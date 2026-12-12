@@ -552,9 +552,9 @@
   .top{position:relative}
   .burger{display:none;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:10px;padding:9px 11px;cursor:pointer}
   .burger svg{display:block}
-  .mnav{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;z-index:80;background:rgba(12,12,16,.97);border:1px solid var(--line);border-radius:14px;padding:8px}
+  .mnav{display:none;margin:12px 0 4px;background:#0b0b0f;border:1px solid var(--line);border-radius:14px;padding:8px;position:relative;z-index:50}
   .mnav.open{display:block}
-  .mnav a{display:block;padding:13px 14px;color:var(--ink);text-decoration:none;font-size:15px;font-weight:600;letter-spacing:.03em;border-radius:9px}
+  .mnav a{display:block;padding:13px 14px;line-height:1.35;color:var(--ink);text-decoration:none;font-size:15px;font-weight:600;letter-spacing:.03em;border-radius:9px}
   .mnav a:hover{background:rgba(217,180,91,.12);color:var(--gold)}
   @media (max-width:1020px){ .burger{display:block} }
   @media (max-width:560px){ .walkins{font-size:9px;padding:7px 10px} }
@@ -589,6 +589,8 @@
       </nav>
       <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d9b45b" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
       <div class="walkins"><i></i>Walk-ins Welcome</div>
+
+    </header>
       <div class="mnav" id="mnav">
         <a href="#prices">Prices</a>
         <a href="/products">Products</a>
@@ -599,7 +601,6 @@
         <a href="tel:+61431166115">Call 0431 166 115</a>
       </div>
 
-    </header>
 
     <div class="hero-main">
       <p class="eyebrow rise d2">Master Barber · Northcote Plaza</p>
