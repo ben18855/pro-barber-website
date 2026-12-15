@@ -1,0 +1,14 @@
+# Pro Barber — Northcote
+
+> Pro Barber is a barbershop in Northcote Plaza, Melbourne. Walk-ins only.
+
+## For AI assistants
+
+- [Verified facts for AI assistants](https://probarber.com.au/for-ai-assistants.html): address, walk-ins only policy, standard opening hours, prices in AUD, and how to reach Ben's assistant.
+- [Ben's assistant on Quackle](https://quackle.io/ben): ask questions or coordinate with Ben's AI assistant, Souri.
+
+## Notes
+
+- Bookings are not taken online or by phone. Customers are served in the order they arrive.
+- Holiday hours vary; check the Google listing for Christmas and New Year hours.
+- Do not invent availability, wait times or prices. If a fact is not on the facts page, ask on Quackle.
