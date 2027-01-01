@@ -485,6 +485,15 @@
   .fact .num{font-size:30px;font-weight:700;color:var(--gold);line-height:1}
   .fact .lbl{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);margin-top:7px}
 
+  /* testimonials */
+  .tst-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media (max-width:820px){ .tst-grid{grid-template-columns:1fr} }
+  .tst{padding:24px 24px 20px;display:flex;flex-direction:column;gap:12px}
+  .tst .stars{color:var(--gold);font-size:16px;letter-spacing:.25em;line-height:1}
+  .tst blockquote{font-size:15.5px;line-height:1.6;color:var(--ink)}
+  .tst .who{margin-top:auto;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint)}
+  .tst-foot{margin-top:24px}
+
   /* visit + hours */
   .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,48px);align-items:start}
   @media (max-width:820px){ .visit-grid{grid-template-columns:1fr} }
@@ -800,6 +809,37 @@
         <div class="glass fact"><div class="num">4.8&#9733;</div><div class="lbl">Real Google reviews</div></div>
         <div class="glass fact"><div class="num">176</div><div class="lbl">Google reviews</div></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section class="sec" id="reviews">
+  <div class="sec-in">
+    <div class="sec-head rv">
+      <p class="eyebrow">Reviews</p>
+      <h2>What our customers <span class="gold">say</span></h2>
+      <p>4.8 &#9733; &middot; 176 Google reviews</p>
+    </div>
+    <div class="tst-grid">
+      <div class="glass tst rv">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>Pro Barbers are amazing! I've been coming here for years and they are always consistently great. Service is top notch.</blockquote>
+        <div class="who">Joe Fernandez</div>
+      </div>
+      <div class="glass tst rv">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>I have been coming here for about 3 years now, Ben is a lovely guy and a great barber. He gets my buzz cut right every time, which sounds easy, but so many other barbers mess it up. He is also very gentle on the scalp, so good if you get irritated easily. He also gives lollipops out to kids, so it's no worries to drag my daughters along. Highly recommended.</blockquote>
+        <div class="who">Adam Nicholls</div>
+      </div>
+      <div class="glass tst rv">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>I have been coming here for years and I would like to express my gratitude to Ben for consistently delivering an outstanding job. He's skills and professionalism, and attention detail are truly exceptional, and I always leave feeling my best. &hellip;</blockquote>
+        <div class="who">M</div>
+      </div>
+    </div>
+    <div class="tst-foot rv">
+      <a class="btn-ghost" href="https://g.page/r/CdZFtRi1Y08DEBM/review" target="_blank" rel="noopener">Read our Google reviews</a>
     </div>
   </div>
 </section>
