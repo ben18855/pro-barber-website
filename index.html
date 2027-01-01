@@ -165,6 +165,14 @@
                 "@type": "Answer",
                 "text": "A beard trim at Pro Barber is $25. A clipper-only face shave is $15."
             }
+        },
+        {
+            "@type": "Question",
+            "name": "What payment methods do you accept?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We accept card and EFTPOS, and cash is welcome too."
+            }
         }
     ]
 }
@@ -635,6 +643,25 @@
 .prices-panel .prow,.price-tags .tag{opacity:1 !important;animation:none !important}
 .hero.show-prices .price-view .prow{animation:none !important}
 }
+
+  /* ---------- MOBILE CALL BAR (mobile only) ---------- */
+  .mobile-callbar{display:none}
+  @media (max-width:768px){
+    .mobile-callbar{
+      display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;
+      gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+      background:rgba(5,5,7,.94);border-top:1px solid var(--line);
+      -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+    }
+    .mobile-callbar a{
+      flex:1;display:flex;align-items:center;justify-content:center;gap:8px;
+      min-height:52px;border-radius:999px;text-decoration:none;
+      font:600 16px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    }
+    .mobile-callbar .cb-dir{background:linear-gradient(100deg,#eed488 0%, var(--gold) 45%, var(--gold-deep) 130%);color:#171307}
+    .mobile-callbar .cb-call{background:rgba(255,255,255,.05);color:var(--ink);border:1px solid var(--line)}
+    body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+  }
 </style>
 </head>
 <body>
@@ -841,6 +868,7 @@
     </div>
     <div class="tst-foot rv">
       <a class="btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Pro+Barber+Northcote+Plaza&query_place_id=ChIJyRyinW5F1moR1kW1GLVjTwM" target="_blank" rel="noopener">Read our Google reviews</a>
+      <a class="btn-ghost" href="https://g.page/r/CdZFtRi1Y08DEBM/review" target="_blank" rel="noopener" style="margin-left:10px">Leave a Google review</a>
     </div>
   </div>
 </section>
@@ -935,6 +963,10 @@
         <summary>How much is a beard trim?</summary>
         <div class="faq-a">A beard trim at Pro Barber is $25. A clipper-only face shave is $15.</div>
       </details>
+      <details class="faq rv">
+        <summary>What payment methods do you accept?</summary>
+        <div class="faq-a">We accept card and EFTPOS, and cash is welcome too.</div>
+      </details>
     </div>
   </div>
 </section>
@@ -962,6 +994,12 @@
   <div class="credit"><img src="data:image/webp;base64,UklGRjIIAABXRUJQVlA4ICYIAABQIgCdASpgAGAAPm0okEWkIiGYDAbgQAbEtQBpFiZC0+U82ivf4/gmzc19PUZtlfMB+2PrN+iz/G+oB/h+om9CXy4/ZR8rvVZfFv9u7VP754e+M32bJcIz/1PlN3r/ArUC9gf4feOwAfkn9M/4PGBpAtADyWP53/0eTj82/xX/f9wb+bf2T/neud7Lv2q9mH9tVsxe5f23NR0ZtgPdStYlOxNNV+lx4m3jle+jws08EdHEb++LJ7BuX9+aw9x0fNqjhfi1A3yn8mzD8jvkP5uWYyqn25P4UbrZMjBTmu6UgO3UhRyHno6A8aEVKw8iijVxjtTS9Y17ffGvtTVJckHu7JA7g5DHIgt+HgfPVseF/cfHEHQJtBGGjTsAAP79dnKXOErhCSSOVSvB3Dk0WR49aMcznXhYGp1TuU59KaaysD2imn5pAtEQiE1e3usV9ujc34aZhbEytpcl0SmlI97iTJQUXCGtyvVcCsRfg6M77xS+1Yato4T/9Nhdd1rzLTA0beU+x2BEOyvzpH5eWns2rs+5gZ8D3kat7hvjhp/NFS73rxd86Q9Z0n8VgqYTQKOzfvkOmPlefCLH5VVtcRD/gNmFszw9rBnfjENuF+nqlP8Wd/0ZIK1u9YCwurE8YjzfFu4FyQhcRJ8gNcrpxJa3TdL9T+pgkgJHAIZmH3Pm/bCRbdjc57ZwLVMUI4ggzQFISl3R+2CIDaToADpwobvtfcy7godg98jmCq7tVNwk1lujnut65sokBqJc4FRet3GejHNTyvQDptRfvPazadMWyWMHh5sur/7JC9R6xHopJLJu73Lnhlo+PGW3Ccbe6Pv8nQjlY6pA/1EFLTJwoRPr6kVc0wc4rPX3mSAem8l84uE1JgsqULV0TtZ8/7dOJY+QAimK9M82IcYEBKqIqZGcpvfFWHwVdhxBF9UrZb1kgmxdlqY/xS/eik1Qqlt8naa+TuAA/Fmq9cba40Vlh8OjJcMWNuM0Kj5I8Xe4+hDWZSVLoO7OMWS0+KL+aFDuJiKNmZ68nZ/+cVTN+0k+rwfPzjwhIaVFf7+Edi8YMqkbnQfQE7qQgjSh9czMbXQD8AJE5Aeflb0CCe4kNFBYHA4x2rq4VslRb7+BghiDRQuP5MK3YaeTNz44mBs++dBccOdf70ZYYp2zfTJigU3Z1QqW4nQ+wuYTF1t/WI3X+wNldqSMG7dHe1fFpkSZsr888byOFkq5K6b+9WkUpf2PabOyC/jWkr/HPfsTUYFNONAGXgfGbzqakKpz5CsSoRwDZcdd5BQuebDDtANLn/AWTqs39Mn2xakZeSxxNmgrvIinvUMGAoASAhQQO7lTtzz53tccZTVPziLyGj2/NG+x1oJ8D0x1vtIv+rHPEfO06rkxXTOeYBdcgdlvb7yMiqNG1/A9U+mQ+wRFEbcoH6CXfuRIy8DEiJBcvU444nfCCqyOhoKwrTOPHpx2++w7KgGqCKeaR0gyFLoKycCNeI0xYA31vgNMhMUJb5i3gMaG3Xj39naIwOAwJB/nNBM9H+CD8iqBDYTda4Kx0JbPkQBp0VhNBxMVbcdCmi0BDkOGvS+W49m2p62essbCmx1b60IO44rF6jXnB0xnK4Hezq4RxeYZ8yQ/scZq/U6HfMs2Yt0IYC28cTP0kVhWGzfWlUcyV2jsMZwjxuYvrpizlRII4zwmAESoH+7jZM1hf9XDDvvTbH67Z/wltZVvzKfPDAj17eY1NQJj0wD7iKYVWp8TpJsmdAK8WeQ/1VysyudPNepVO5c8oPZFTJO6xvtRBFPceECpgo6YIY/VKQFhSoYMmdtpWRrQXv6Ct+tyseMNBszD9b+lZN7DO6AuvLZsNikaGwYM9NVpJlB8WQdQNIg2s3ZLmBVbPoOVQmwf0s7EDHKUnlT3D+xqIoZI7TDlKMOPULE4Dl+78spgilCOil63qsYEaiLOxywRgnZs4hdF6rx49e000RjHVqDrb8PBxiRA0y4otDoAv19XocMobjfPMKtjfMMHF5yFpD7paajHUE+DFtG2AVwNmRDoEyXZFcb+yZ5J6fNn1XgB4LukkORSGkI/NbmJz6nmsY9eaUdhzAcS1qcl9jJOqxzlpRqTiLQQlM0KkkP1V8ZLKyHHPDnQimvYl9+Cd6inYKnngx4W8u3SjfrnilQP5pVqe5HNZDvkWqGjF4CqJ0WbNGQmV8k7nCQ1TpAY4SwFw3+nuXrqTJFdb7QvysbXTB3V2lPpoNHxMPGO02dw+PS6zYN3E0zWSZfxnIQHOmJ1AvKhEWYgoyuSW3YkDH1tw4Kc0PZU0Uv6nNYbJRM/nqTSK4ho/+AhUHFCqvSgC0ZLF9zheWgLTcxU0N8iPuAgp2dTwLaeMfAzuopvzH6bfCSC6RcDPBhaEQx5hnmdvfG5h+efYyIdZfB6XmX7rk3q8RTWNywYhr+757bNG5Ao+j4vLm7d2vUceDt//0mQQ3n3nzfrvDqFaRuzXflgcs1sXVb2+3zF6rOtvwsGaHDN4Qcwm6A7rPYHu5dGP9mMLZTg6CDcX8RNCuAa8+CJZU9hy640/8oSqz3oGO57Uy6nlZbSQteVFci7hnm86pULor+bEz2ANV9fNGzKGWS8bDK5PZg6ghDYRHtA0x8fidoTavBVr08yzUzF+sYFin2+YZbegPAeAQL/PUNW8SG2lfX8Y8Npvx8JS152LDcdxwvcA39oLHNO/NDBQ0jkmDgGpbMHbi5yEx7+QrsxfF37kTU2410589p7YIgFU2NHvsLJzAFc0NuhtMjsSO/XixTVwQAA" alt="Souri, the website builder"><span>Website built by <b>Souri</b></span></div>
 
 </footer>
+<!-- ===== MOBILE CALL BAR (mobile only) ===== -->
+<div class="mobile-callbar">
+  <a class="cb-dir" href="https://www.google.com/maps/dir/?api=1&destination=Pro+Barber+Northcote+Plaza&destination_place_id=ChIJyRyinW5F1moR1kW1GLVjTwM" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Get Directions</a>
+  <a class="cb-call" href="tel:+61431166115"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call 0431 166 115</a>
+</div>
+
 
 <script>
 (function(){
