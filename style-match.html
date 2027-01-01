@@ -93,7 +93,7 @@
 :root{
   --black:#0a0a0a; --coal:#131313; --panel:#1b1b1b; --white:#ffffff;
   --paper:#fbfaf7; --ink:#141414; --muted-dark:#a8a29a; --muted-light:#5c574f;
-  --gold:#cfa65c; --gold-deep:#9a7a34; --line-dark:#2c2c2c; --line-light:#e7e2d6;
+  --gold:#d9b45b; --gold-deep:#9a7a34; --line-dark:#2c2c2c; --line-light:#e7e2d6;
   --radius:14px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -110,7 +110,7 @@ header.top, .mnav{--ink:#f4f1ea;--muted:rgba(244,241,234,.62);--line:rgba(255,25
 header.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(120deg, rgba(255,255,255,.06), rgba(255,255,255,.015));-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);position:relative;z-index:50}
 header.top img.logo{height:52px;width:auto;display:block}
 nav.topnav{display:flex;gap:26px;align-items:center}
-nav.topnav a{text-decoration:none;font-size:12px;letter-spacing:.2em;font-weight:600;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+nav.topnav a{text-decoration:none;font-size:12px;letter-spacing:.2em;font-weight:600;text-transform:uppercase;color:var(--muted);white-space:nowrap;padding:16px 0;line-height:14px}
 nav.topnav a:hover{color:var(--gold)}
 nav.topnav a.call{color:var(--gold)}
 .topnav a.call{display:inline-block;transition:transform .38s cubic-bezier(.34,1.45,.64,1),color .25s ease}
@@ -157,14 +157,14 @@ section{scroll-margin-top:84px}
 .hero h1{font-size:clamp(2rem,5.6vw,3.6rem);font-weight:600}
 .hero h1 em{font-style:normal;color:var(--gold)}
 .hero p.lede{max-width:620px;margin:18px auto 0;color:#ddd8cf;font-size:1.08rem}
-.badge{display:inline-block;margin-top:30px;border:1.5px solid var(--gold);border-radius:999px;background:rgba(207,166,92,.08);padding:10px 22px;font-family:"Oswald",sans-serif;font-size:1rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.badge{display:inline-block;margin-top:30px;border:1.5px solid var(--gold);border-radius:999px;background:rgba(217,180,91,.08);padding:10px 22px;font-family:"Oswald",sans-serif;font-size:1rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
 .hero-ctas{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;align-items:center;margin-top:36px}
 .hero-poster{max-width:400px;margin:0 auto 40px;border:1px solid var(--line-dark);border-radius:var(--radius);overflow:hidden}
 .hero-poster img{width:100%;height:auto}
 
 /* ---------- How it works ---------- */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1020px;margin:0 auto}
-.step{background:rgba(207,166,92,.08);border:1px solid rgba(207,166,92,.45);border-radius:12px;padding:24px 20px;text-align:center}
+.step{background:rgba(217,180,91,.08);border:1px solid rgba(217,180,91,.45);border-radius:12px;padding:24px 20px;text-align:center}
 .step .num{font-family:"Oswald",sans-serif;font-size:2.6rem;font-weight:600;color:var(--gold);line-height:1}
 .step h3{font-size:1.25rem;margin:14px 0 10px;color:var(--gold)}
 .step p{color:#ddd8cf;font-size:.95rem}
@@ -236,7 +236,7 @@ footer small{color:#7d786e;font-size:.82rem;display:block;margin-top:16px}
 .sm-note{margin-top:16px;color:var(--muted-dark);font-size:.9rem}
 .sm-scan{position:relative;max-width:340px;margin:0 auto;border-radius:12px;overflow:hidden;border:1px solid var(--line-dark);line-height:0}
 .sm-scan img{width:100%}
-.sm-scanline{position:absolute;left:0;right:0;height:26%;top:-26%;background:linear-gradient(180deg,rgba(207,166,92,0) 0%,rgba(207,166,92,.35) 55%,rgba(207,166,92,.9) 100%);border-bottom:2px solid var(--gold);animation:sm-scan-move 2.2s ease-in-out infinite}
+.sm-scanline{position:absolute;left:0;right:0;height:26%;top:-26%;background:linear-gradient(180deg,rgba(217,180,91,0) 0%,rgba(217,180,91,.35) 55%,rgba(217,180,91,.9) 100%);border-bottom:2px solid var(--gold);animation:sm-scan-move 2.2s ease-in-out infinite}
 @keyframes sm-scan-move{0%{top:-26%}50%{top:100%}100%{top:-26%}}
 @media (prefers-reduced-motion: reduce){.sm-scanline{animation:none;top:40%}}
 .sm-status{margin-top:22px;font-family:"Oswald",sans-serif;font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
@@ -252,7 +252,7 @@ footer small{color:#7d786e;font-size:.82rem;display:block;margin-top:16px}
 .sm-tile .sm-cap span{color:var(--gold);font-family:"Oswald",sans-serif}
 .sm-tile.winner{border-color:#22b14c;box-shadow:0 0 0 3px #22b14c,0 0 26px rgba(34,177,76,.45)}
 .sm-tile .sm-top{position:absolute;top:8px;right:8px;background:#22b14c;color:#fff;font-family:"Oswald",sans-serif;font-weight:700;font-size:.78rem;letter-spacing:.06em;padding:5px 10px;border-radius:999px;z-index:2}
-.sm-why{margin-top:26px;text-align:left;background:rgba(207,166,92,.08);border:1px solid rgba(207,166,92,.45);border-radius:12px;padding:22px}
+.sm-why{margin-top:26px;text-align:left;background:rgba(217,180,91,.08);border:1px solid rgba(217,180,91,.45);border-radius:12px;padding:22px}
 .sm-why h3{color:var(--gold);font-size:1.2rem;margin-bottom:8px}
 .sm-why-head{font-weight:600;color:#fff}
 .sm-why ul{list-style:none;margin-top:10px}
